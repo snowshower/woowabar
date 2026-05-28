@@ -1,0 +1,11 @@
+# 구글 API 인증 파일 (절대 업로드 금지)
+credentials.json
+client_secret_*.json
+
+# 로컬 테스트용 북마크 데이터 파일
+my_bookmarks.json
+
+# 빌드 결과물 및 캐시 폴더
+bin/
+obj/
+.vs/
